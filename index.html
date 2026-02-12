@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon Resort | UAE Luxury Stay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)), 
+                        url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="glass-nav flex items-center justify-between px-6 md:px-12 py-5 sticky top-0 z-40 border-b border-slate-200/50">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                <span class="text-white font-bold text-xl">G</span>
+            </div>
+            <div class="text-xl font-extrabold text-slate-900 tracking-tighter uppercase">
+                Grand<span class="text-blue-600">Horizon</span>
+            </div>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest text-slate-600">
+            <a href="#" class="hover:text-blue-600 transition">Accommodations</a>
+            <a href="#" class="hover:text-blue-600 transition">Dining</a>
+            <a href="#" class="hover:text-blue-600 transition">Experience</a>
+        </div>
+        <button class="bg-slate-900 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-blue-600 transition shadow-xl">
+            Book a Stay
+        </button>
+    </nav>
+
+    <header class="hero-gradient h-[85vh] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-8xl font-bold mb-6 tracking-tight">Experience <span class="text-blue-400">Excellence.</span></h1>
+            <p class="text-lg md:text-2xl text-slate-200 mb-10 max-w-2xl mx-auto leading-relaxed">
+                A sanctuary of coastal luxury in the heart of the Emirates. From private villas to world-class dining.
+            </p>
+            
+            <div class="bg-white p-2 rounded-2xl shadow-2xl flex flex-col md:flex-row gap-2 items-center max-w-4xl mx-auto">
+                <div class="flex-1 text-left px-6 py-3 w-full border-r border-slate-100">
+                    <label class="block text-[10px] uppercase font-black text-slate-400 tracking-widest">Arrival</label>
+                    <input type="text" placeholder="Select Date" class="text-slate-800 font-bold outline-none w-full placeholder-slate-300">
+                </div>
+                <div class="flex-1 text-left px-6 py-3 w-full border-r border-slate-100">
+                    <label class="block text-[10px] uppercase font-black text-slate-400 tracking-widest">Room Type</label>
+                    <select class="text-slate-800 font-bold outline-none w-full bg-transparent appearance-none">
+                        <option>Ocean Vista Suite</option>
+                        <option>Deluxe Garden Room</option>
+                        <option>Royal Horizon Villa</option>
+                    </select>
+                </div>
+                <button class="bg-blue-600 w-full md:w-auto px-12 py-5 rounded-xl font-black uppercase text-sm tracking-widest hover:bg-blue-700 transition">
+                    Check Availability
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto py-24 px-6">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+            <div class="max-w-2xl">
+                <h2 class="text-4xl font-bold text-slate-900 mb-4 tracking-tight">Curated Comfort in the UAE</h2>
+                <p class="text-slate-500 text-lg">Our resort combines temperature-controlled luxury with the traditional warmth of Arabian hospitality.</p>
+            </div>
+            <div class="text-blue-600 font-bold flex items-center gap-2 cursor-pointer">
+                View Gallery 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-300 transition-all group">
+                <div class="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 5a7 7 0 000 14 7 7 0 000-14z" /></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Hammam Spa</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Traditional wellness open daily from 9:00 AM to 10:00 PM.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-300 transition-all group">
+                <div class="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/center" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Prayer Rooms</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Dedicated Musalla for men and women located on the Ground Floor.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-300 transition-all group">
+                <div class="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                    <svg xmlns="http://www.w3.org/2000/center" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" /></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Valet Parking</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Complimentary professional valet service for all registered guests.</p>
+            </div>
+
+            <div class="bg-blue-600 p-8 rounded-3xl shadow-xl border border-blue-500 text-white transition-all group">
+                <div class="w-14 h-14 bg-blue-500 rounded-2xl flex items-center justify-center text-white mb-6">
+                    <svg xmlns="http://www.w3.org/2000/center" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-white">Ask Horizon AI</h3>
+                <p class="text-sm text-blue-100 leading-relaxed">Need help with prices in Dirhams or room availability? Chat with us!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 py-20 px-6 text-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-6 italic opacity-50 font-serif">Grand Horizon Resort & Spa</h2>
+            <div class="flex justify-center space-x-6 text-slate-400 text-sm mb-10">
+                <span>Privacy Policy</span>
+                <span>Terms of Service</span>
+                <span>Tourism Dirham Notice</span>
+            </div>
+            <p class="text-xs text-slate-600 uppercase tracking-widest">© 2026 Linkiton. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        !function (d, s, o) {
+            var h = d.head || d.getElementsByTagName("head")[0],
+                j = d.createElement("script");
+            j.async = true; j.defer = true; j.type = "text/javascript";
+            j.src = s + "/static/js/widget.js?config=" + encodeURIComponent(JSON.stringify(o));
+            h.appendChild(j);
+        }(document, "https://dev.linkiton.com", {
+            "botId": "9184cb6ee6fd41df8a24755e12209186",
+            "botBaseUrl": "https://dev.linkiton.com",
+            "apiBaseUrl": "https://devapi.linkiton.com"
+        });
+    </script>
+
+</body>
+</html>
